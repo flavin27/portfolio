@@ -26,7 +26,7 @@
 }
 
 @layer base {
-  html { scroll-padding-top: 2rem; }
+  html { scroll-padding-top: 6rem; }
   @media (prefers-reduced-motion: no-preference) {
     html { scroll-behavior: smooth; }
   }
