@@ -33,3 +33,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# currículo com telefone: não publicar (a versão pública fica em cv/ e public/)
+/curriculo-flavio-2027.tex
+/curriculo_flavio_2027.pdf
