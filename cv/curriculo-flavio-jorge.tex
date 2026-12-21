@@ -1,0 +1,171 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+\moderncvstyle{banking}
+\moderncvcolor{black}
+\nopagenumbers{}
+
+% ===== ATS: fontes e mapeamento Unicode (texto extraivel corretamente) =====
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\usepackage[scale=0.97]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+% ===== spacing global =====
+\setlength{\parskip}{0pt}
+\setlength{\hintscolumnwidth}{2.3cm}
+
+\AtBeginEnvironment{itemize}{
+\small
+\setlength{\itemsep}{1.5pt}
+\setlength{\parskip}{0pt}
+\setlength{\parsep}{0pt}
+\setlength{\topsep}{3pt}
+}
+
+\name{Flavio}{Jorge}
+
+% ===== ENTRY TEMPLATE =====
+% args: [espaco] {data} {organizacao} {cargo} {local} {(nao usado)} {corpo}
+\newcommand{\customcventry}[7][0.6em]{
+\begin{tabular}{@{}l}
+{\bfseries #4} \\
+{\itshape #3}
+\end{tabular}
+\hfill
+\begin{tabular}{l@{}}
+{\bfseries #5} \\
+{\itshape #2}
+\end{tabular}%
+\ifx&#7&
+\else{
+\\[-0.25em]
+\begin{minipage}{\maincolumnwidth}
+\small#7
+\end{minipage}
+}\fi
+
+\par\addvspace{0.5em}
+}
+
+\begin{document}
+
+\makecvtitle
+
+\vspace*{-10mm}
+
+\begin{center}
+\textbf{Desenvolvedor Backend} \textbar{} PHP (Laravel) \textperiodcentered{} Java \textperiodcentered{} C\# (.NET) \textperiodcentered{} Go
+\end{center}
+
+\vspace{-6mm}
+
+\begin{center}
+\small
+Rio de Janeiro, RJ \textbar{} flaviojorge03@gmail.com\\[0.1cm]
+{\color{blue}\href{https://www.linkedin.com/in/flaviojorgediniz/}{linkedin.com/in/flaviojorgediniz}}
+\textbar{}
+{\color{blue}\href{https://github.com/flavin27}{github.com/flavin27}}
+\textbar{}
+{\color{blue}\href{https://flaviojorge.dev/}{flaviojorge.dev}}
+\end{center}
+
+% ===== RESUMO =====
+\section{Resumo}
+Desenvolvedor backend com experiência em APIs REST e serviços SQL em PHP (Laravel), Java e C\# (.NET). Base sólida em POO, arquitetura limpa, design patterns, testes automatizados e Docker. Bolsista de iniciação científica (CNPq) em compiladores e graduando em Ciência da Computação na UFRJ.
+
+% ===== HABILIDADES =====
+\section{Habilidades}
+\textbf{Programação:} PHP, Java, C\#, Go, Python, SQL, C, Lua\\
+\textbf{Backend:} Laravel, .NET, APIs REST, POO, Arquitetura Limpa, Design Patterns, Testes Unitários\\
+\textbf{Dados:} SQL, modelagem relacional, otimização de queries\\
+\textbf{DevOps e Ferramentas:} Docker, Git, Azure DevOps, Linux\\
+\textbf{Idiomas:} Português (Nativo), Inglês (Avançado)
+
+% ===== EXPERIÊNCIA =====
+\section{Experiência}
+
+\customcventry
+{08/2024 -- presente}
+{Caronaê}
+{Desenvolvedor Backend}
+{Rio de Janeiro, RJ}
+{}
+{
+\textit{Tecnologias: PHP (Laravel), Java, SQL, Docker}\par\vspace{2pt}
+\begin{itemize}[leftmargin=0.5cm, label={\textbullet}]
+\item Desenvolvo e mantenho APIs REST e serviços backend em PHP (Laravel) e Java.
+\item Estruturei o backend em camadas de domínio com Design Patterns e arquitetura limpa, mantendo os módulos desacoplados.
+\item Implementei testes automatizados que melhoraram a confiabilidade, a manutenibilidade e a escalabilidade.
+\item Modelei bancos SQL e otimizei queries; uso Docker nos ambientes de desenvolvimento e deploy.
+\end{itemize}
+}
+
+\customcventry
+{03/2026 -- presente}
+{CNPq}
+{Bolsista de Iniciação Científica}
+{Rio de Janeiro, RJ}
+{}
+{
+\vspace{2pt}
+\begin{itemize}[leftmargin=0.5cm, label={\textbullet}]
+\item Pesquiso linguagens de programação, compiladores e tipagem dinâmica, com trabalho prático em Lua e Go.
+\item Desenvolvo componentes de compiladores: análise léxica, sintática e semântica.
+\item Escrevo artigos científicos e participo de eventos acadêmicos.
+\end{itemize}
+}
+
+\customcventry
+{12/2023 -- 07/2024}
+{Netcon Americas}
+{Estágio em Desenvolvimento Backend}
+{Rio de Janeiro, RJ}
+{}
+{
+\textit{Tecnologias: PHP (Laravel), C\# (.NET), SQL, Azure DevOps}\par\vspace{2pt}
+\begin{itemize}[leftmargin=0.5cm, label={\textbullet}]
+\item Desenvolvi e mantive APIs backend em PHP (Laravel) e C\# (.NET).
+\item Integrei bancos SQL e escrevi testes unitários.
+\item Apoiei o deploy e a organização de pipelines no Azure DevOps.
+\end{itemize}
+}
+
+\customcventry
+{03/2025 -- 12/2025}
+{UFRJ}
+{Monitor de Programação 1}
+{Rio de Janeiro, RJ}
+{}
+{
+\vspace{1pt}
+\begin{itemize}[leftmargin=0.5cm, label={\textbullet}]
+\item Apoiei alunos em programação e lógica, auxiliei em aulas e laboratórios e corrigi exercícios com feedback individual.
+\end{itemize}
+}
+
+% ===== EDUCAÇÃO =====
+\section{Educação}
+
+\customcventry
+{2024 -- 2027}
+{Universidade Federal do Rio de Janeiro (UFRJ)}
+{Bacharelado em Ciência da Computação}
+{Rio de Janeiro, RJ}
+{}
+{Disciplinas relevantes: Banco de Dados, Algoritmos em Grafos, Arquitetura de Computadores, Computação Científica e Análise de Dados, Modelagem Matemática e Computacional.
+}
+
+\customcventry
+{2022 -- 2024}
+{Universidade do Estado do Rio de Janeiro (UERJ)}
+{Bacharelado em Ciência da Computação (transferido para a UFRJ)}
+{Rio de Janeiro, RJ}
+{}
+{Teoria da Computação, Elementos da Lógica, Cálculo das Probabilidades}
+
+\end{document}
